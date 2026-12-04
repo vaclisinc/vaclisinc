@@ -101,13 +101,13 @@
     "description": "UC Berkeley enrollment info",
     "language": "TypeScript",
     "stars": 89,
-    "forks": 19,
+    "forks": 20,
     "topics": [
       "enrollment",
       "scheduling"
     ],
     "archived": false,
-    "fetchedAt": "2026-11-10T08:27:54.400Z"
+    "fetchedAt": "2026-12-04T02:00:50.548Z"
   },
   "taipei-doit/townpass2024-parking": {
     "full_name": "taipei-doit/townpass2024-parking",
