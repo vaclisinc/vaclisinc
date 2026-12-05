@@ -100,14 +100,14 @@
     "name": "berkeleytime",
     "description": "UC Berkeley enrollment info",
     "language": "TypeScript",
-    "stars": 89,
+    "stars": 90,
     "forks": 20,
     "topics": [
       "enrollment",
       "scheduling"
     ],
     "archived": false,
-    "fetchedAt": "2026-12-04T02:00:50.548Z"
+    "fetchedAt": "2026-12-05T09:07:38.085Z"
   },
   "taipei-doit/townpass2024-parking": {
     "full_name": "taipei-doit/townpass2024-parking",
@@ -127,10 +127,10 @@
     "name": "Claude-Code-Remote",
     "description": "Control Claude Code remotely via email、discord、telegram. Start tasks locally, receive notifications when Claude completes them, and send new commands by simply replying to emails.",
     "language": "JavaScript",
-    "stars": 1292,
+    "stars": 1291,
     "forks": 136,
     "topics": [],
     "archived": false,
-    "fetchedAt": "2026-12-01T17:25:48.404Z"
+    "fetchedAt": "2026-12-05T09:07:38.538Z"
   }
 }
