@@ -127,10 +127,10 @@
     "name": "Claude-Code-Remote",
     "description": "Control Claude Code remotely via email、discord、telegram. Start tasks locally, receive notifications when Claude completes them, and send new commands by simply replying to emails.",
     "language": "JavaScript",
-    "stars": 1291,
+    "stars": 1290,
     "forks": 136,
     "topics": [],
     "archived": false,
-    "fetchedAt": "2026-12-05T09:07:38.538Z"
+    "fetchedAt": "2026-12-14T15:40:49.961Z"
   }
 }
