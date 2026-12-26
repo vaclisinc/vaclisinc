@@ -57,7 +57,7 @@
     "name": "midi-realplayer",
     "description": "An npm package for embedding MIDI-realplayer in your demo website.",
     "language": "TypeScript",
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "topics": [
       "midi-player",
@@ -65,7 +65,7 @@
       "web-audio"
     ],
     "archived": false,
-    "fetchedAt": "2026-11-03T07:56:23.310Z"
+    "fetchedAt": "2026-12-26T07:18:22.827Z"
   },
   "vaclisinc/midi-realplayer-vscode": {
     "full_name": "vaclisinc/midi-realplayer-vscode",
