@@ -5,13 +5,13 @@
     "description": "[NeurIPS 2026 E&D] 𝗣𝗶𝘁𝗰𝗵𝗕𝗲𝗻𝗰𝗵: Measuring Pitch Hearing in Audio-Language Models",
     "language": "Python",
     "stars": 2,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "audio-language-model",
       "music-understanding"
     ],
     "archived": false,
-    "fetchedAt": "2026-12-23T07:17:33.600Z"
+    "fetchedAt": "2026-12-28T08:09:36.519Z"
   },
   "vaclisinc/MIDI-REPA": {
     "full_name": "vaclisinc/MIDI-REPA",
